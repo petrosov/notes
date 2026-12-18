@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: php-calendar
+    runtime: docker
+    plan: free
+    healthCheckPath: /
+    autoDeployTrigger: commit
